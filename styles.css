@@ -1,0 +1,110 @@
+:root {
+  color-scheme: light;
+  --background: #f6f8fb;
+  --surface: #ffffff;
+  --text: #182033;
+  --muted: #667085;
+  --line: #d9e0ea;
+  --accent: #0a84ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+  line-height: 1.75;
+}
+
+a {
+  color: var(--accent);
+}
+
+.shell {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 48px 20px 64px;
+}
+
+.hero,
+.section {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 28px;
+}
+
+.hero {
+  margin-bottom: 18px;
+}
+
+.section + .section {
+  margin-top: 16px;
+}
+
+.eyebrow,
+.updated,
+.footer {
+  color: var(--muted);
+}
+
+.eyebrow,
+.updated {
+  font-size: 0.92rem;
+}
+
+h1,
+h2 {
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+
+h2 {
+  font-size: 1.35rem;
+}
+
+p,
+ul {
+  margin: 0 0 12px;
+}
+
+ul {
+  padding-left: 1.3rem;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.nav a,
+.mail {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: inline-flex;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.mail {
+  font-weight: 700;
+}
+
+.footer {
+  font-size: 0.9rem;
+  margin-top: 24px;
+}
